@@ -1,0 +1,93 @@
+/* write.module.css */
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 1rem;
+}
+
+/* 라벨 스타일 (제목, 내용 텍스트) */
+.label {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 0.5rem;
+    margin-top: 1.5rem;
+    display: block;
+}
+
+/* 제목 입력창 - 한 줄 느낌으로 크고 굵게 */
+.titleInput {
+    width: 100%;
+    height: 60px;
+    /* 높이 고정 */
+    padding: 10px 0;
+    font-size: 2rem;
+    /* 제목답게 폰트 키움 */
+    font-weight: bold;
+    border: none;
+    border-bottom: 2px solid #e9ecef;
+    /* 하단 밑줄만 */
+    outline: none;
+    resize: none;
+    /* 크기 조절 막기 */
+    background: transparent;
+    transition: border-color 0.2s;
+}
+
+.titleInput:focus {
+    border-bottom-color: #333;
+    /* 포커스 시 밑줄 진하게 */
+}
+
+.titleInput::placeholder {
+    color: #adb5bd;
+    /* 회색 플레이스홀더 */
+    font-weight: bold;
+}
+
+/* 내용 입력창 - 넓은 영역 */
+.contentInput {
+    width: 100%;
+    min-height: 500px;
+    /* 충분한 높이 확보 */
+    padding: 1rem 0;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    border: none;
+    outline: none;
+    resize: none;
+    background: transparent;
+}
+
+.contentInput::placeholder {
+    color: #adb5bd;
+}
+
+/* 버튼 영역 - 오른쪽 정렬 */
+.btnWrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 2rem;
+}
+
+.saveBtn {
+    background-color: #12b886;
+    /* 벨로그 스타일의 민트색 or 원하시는 색 */
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.saveBtn:hover {
+    background-color: #0ca678;
+}
+
+.saveBtn:active {
+    transform: translateY(2px);
+}
