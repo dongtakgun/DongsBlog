@@ -1,17 +1,17 @@
 import Link from "next/link";
 import "./globals.css";
 import mockPosts from "./mock/mockdata";
-import { BlogPost } from "./types/type";
 import style from "./page.module.css";
+
 
 export default function mainPage() {
   return (
     <div className={style.mainContainer}>
       {/* 블로그 글 그리드 영역 */}
       <div className={style.postGrid}>
-        {mockPosts.map((post: BlogPost) => (
+        {mockPosts.map((post) => (
           <article key={post.id} className={style.postCard}>
-            <Link href={`/posts/${post.id}`} className={style.postLink}>
+            <Link href={`/blog/${post.id}`} className={style.postLink}>
               {/* 1. 썸네일 이미지 */}
               <div className={style.cardImageWrapper}>
                 {/* next/image를 쓰면 좋지만 편의상 img 태그 사용 */}

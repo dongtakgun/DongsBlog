@@ -10,4 +10,5 @@ export interface BlogPost {
         name: string;
         avatarUrl: string;
     };
+    detail: string;
 }

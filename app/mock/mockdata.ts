@@ -1,6 +1,6 @@
 import { BlogPost } from "../types/type";
 
-const mockPosts: BlogPost[] = [
+export const mockPosts: BlogPost[] = [
     {
         id: 1,
         title: "2년 차 주니어가 15년 차 개발자와 사이드 프로젝트를 하며 배운 점",
@@ -12,7 +12,8 @@ const mockPosts: BlogPost[] = [
         author: {
             name: "Yoon Robin",
             avatarUrl: "https://placehold.co/50x50/333/fff?text=YR"
-        }
+        },
+        detail: "이것은 내용이야1"
     },
     {
         id: 2,
@@ -25,7 +26,8 @@ const mockPosts: BlogPost[] = [
         author: {
             name: "Mindjack",
             avatarUrl: "https://placehold.co/50x50/555/fff?text=MJ"
-        }
+        },
+        detail: "이것은 내용이야1"
     },
     {
         id: 3,
@@ -38,7 +40,8 @@ const mockPosts: BlogPost[] = [
         author: {
             name: "Tech Lover",
             avatarUrl: "https://placehold.co/50x50/222/fff?text=TL"
-        }
+        },
+        detail: "이것은 내용이야1"
     },
     {
         id: 4,
@@ -51,7 +54,8 @@ const mockPosts: BlogPost[] = [
         author: {
             name: "Design Guru",
             avatarUrl: "https://placehold.co/50x50/888/fff?text=DG"
-        }
+        },
+        detail: "이것은 내용이야1"
     },
 ];
 
