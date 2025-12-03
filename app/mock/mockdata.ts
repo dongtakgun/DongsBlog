@@ -27,7 +27,7 @@ export const mockPosts: BlogPost[] = [
             name: "Mindjack",
             avatarUrl: "https://placehold.co/50x50/555/fff?text=MJ"
         },
-        detail: "이것은 내용이야1"
+        detail: "이것은 내용이야2"
     },
     {
         id: 3,
